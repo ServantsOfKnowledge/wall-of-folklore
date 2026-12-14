@@ -44,7 +44,7 @@
 "src": "assets/logos/ignca.ico"
 },
 "ilam": {
-"from": "https://icons.duckduckgo.com/ip3/www.ru.ac.za.ico",
+"from": "https://www.ru.ac.za/favicon.ico",
 "src": "assets/logos/ilam.ico"
 },
 "imp": {
@@ -88,7 +88,7 @@
 "src": "assets/logos/norsk-folkemuseum.webp"
 },
 "paradisec": {
-"from": "https://www.paradisec.org.au/favicon.ico",
+"from": "https://icons.duckduckgo.com/ip3/www.paradisec.org.au.ico",
 "src": "assets/logos/paradisec.ico"
 },
 "pari": {
@@ -130,6 +130,10 @@
 "storycorps": {
 "from": "https://cdndotorg.storycorps.org/uploads/favicon-sc-org-6ac7ddcb33770-6ac7ddcb33772.png",
 "src": "assets/logos/storycorps.png"
+},
+"tla": {
+"from": "https://archive.mpi.nl/system/files/tla.ico",
+"src": "assets/logos/tla.ico"
 },
 "tttirm": {
 "from": "https://icons.duckduckgo.com/ip3/www.tetaurawhiri.govt.nz.ico",
