@@ -1,1 +1,142 @@
-{}
+{
+"afc": {
+"from": "https://icons.duckduckgo.com/ip3/www.loc.gov.ico",
+"src": "assets/logos/afc.ico"
+},
+"aiatsis": {
+"from": "https://icons.duckduckgo.com/ip3/aiatsis.gov.au.ico",
+"src": "assets/logos/aiatsis.ico"
+},
+"ailla": {
+"from": "https://ailla.utexas.org/favicon.ico",
+"src": "assets/logos/ailla.ico"
+},
+"aim": {
+"from": "https://archiveofindianmusic.org/assets/favicon.jpg",
+"src": "assets/logos/aim.jpg"
+},
+"anla": {
+"from": "https://www.uaf.edu/_resources/images/favicon.ico",
+"src": "assets/logos/anla.ico"
+},
+"berlin-phon": {
+"from": "https://www.smb.museum/_assets/039206741bf4587f2033bb29864a8b5a/img/favicon.ico",
+"src": "assets/logos/berlin-phon.ico"
+},
+"efa": {
+"from": "https://icons.duckduckgo.com/ip3/www.folklore.ee.ico",
+"src": "assets/logos/efa.ico"
+},
+"elar": {
+"from": "https://icons.duckduckgo.com/ip3/www.elararchive.org.ico",
+"src": "assets/logos/elar.png"
+},
+"elp": {
+"from": "https://www.endangeredlanguages.com/sites/default/files/ELP-Favicon.svg",
+"src": "assets/logos/elp.svg"
+},
+"grimmwelt": {
+"from": "https://www.grimmwelt.de/assets/icons/apple-touch-icon.png",
+"src": "assets/logos/grimmwelt.png"
+},
+"ignca": {
+"from": "https://ignca.gov.in/wp-content/uploads/2022/01/favicon.ico",
+"src": "assets/logos/ignca.ico"
+},
+"ilam": {
+"from": "https://icons.duckduckgo.com/ip3/www.ru.ac.za.ico",
+"src": "assets/logos/ilam.ico"
+},
+"imp": {
+"from": "https://indianmemoryproject.com/wp-content/uploads/2024/11/cropped-IMPLogo2024-180x180.png",
+"src": "assets/logos/imp.png"
+},
+"isof": {
+"from": "https://www.isof.se/images/18.44b3b69f179568601f18d7b2/1623070502588/favicon.ico",
+"src": "assets/logos/isof.ico"
+},
+"kahaka": {
+"from": "https://icons.duckduckgo.com/ip3/hilo.hawaii.edu.ico",
+"src": "assets/logos/kahaka.ico"
+},
+"living-tongues": {
+"from": "https://icons.duckduckgo.com/ip3/livingtongues.org.ico",
+"src": "assets/logos/living-tongues.png"
+},
+"munfla": {
+"from": "https://www.mun.ca/appinclude/stratum/favicon/apple-touch-icon-180x180.png",
+"src": "assets/logos/munfla.png"
+},
+"nfc": {
+"from": "https://www.ucd.ie/irishfolklore/en/t4media/apple-touch-icon.png?v=0.0.2",
+"src": "assets/logos/nfc.png"
+},
+"nfsc": {
+"from": "https://icons.duckduckgo.com/ip3/www.indianfolklore.org.ico",
+"src": "assets/logos/nfsc.ico"
+},
+"nga-taonga": {
+"from": "https://dhlz08bawgtqj.cloudfront.net/static/46dc39f7/images/apple-touch-icon.png",
+"src": "assets/logos/nga-taonga.png"
+},
+"norsk-folkemuseum": {
+"from": "https://ems.dimu.org/image/013AksaJmhgj?dimension=180",
+"src": "assets/logos/norsk-folkemuseum.webp"
+},
+"paradisec": {
+"from": "https://icons.duckduckgo.com/ip3/www.paradisec.org.au.ico",
+"src": "assets/logos/paradisec.ico"
+},
+"pari": {
+"from": "https://ruralindiaonline.org/favicon.ico?favicon.0lvc4a1x.tcqk.ico",
+"src": "assets/logos/pari.ico"
+},
+"partition-archive": {
+"from": "https://icons.duckduckgo.com/ip3/www.1947partitionarchive.org.ico",
+"src": "assets/logos/partition-archive.png"
+},
+"phonogrammarchiv": {
+"from": "https://icons.duckduckgo.com/ip3/www.oeaw.ac.at.ico",
+"src": "assets/logos/phonogrammarchiv.ico"
+},
+"sfc": {
+"from": "https://icons.duckduckgo.com/ip3/library.unc.edu.ico",
+"src": "assets/logos/sfc.png"
+},
+"skansen": {
+"from": "https://www.skansen.se/wp-content/uploads/2024/11/cropped-skansen_favicon-180x180.png",
+"src": "assets/logos/skansen.png"
+},
+"sks": {
+"from": "https://www.finlit.fi/wp-content/themes/sks/dist/images/favicon.png",
+"src": "assets/logos/sks.png"
+},
+"smithsonian-folklife": {
+"from": "https://icons.duckduckgo.com/ip3/folklife.si.edu.ico",
+"src": "assets/logos/smithsonian-folklife.png"
+},
+"sss": {
+"from": "https://icons.duckduckgo.com/ip3/www.ed.ac.uk.ico",
+"src": "assets/logos/sss.ico"
+},
+"st-fagans": {
+"from": "https://icons.duckduckgo.com/ip3/museum.wales.ico",
+"src": "assets/logos/st-fagans.png"
+},
+"storycorps": {
+"from": "https://cdndotorg.storycorps.org/uploads/favicon-sc-org-6ac7ddcb33770-6ac7ddcb33772.png",
+"src": "assets/logos/storycorps.png"
+},
+"tttirm": {
+"from": "https://icons.duckduckgo.com/ip3/www.tetaurawhiri.govt.nz.ico",
+"src": "assets/logos/tttirm.png"
+},
+"ulster": {
+"from": "https://www.nationalmuseumsni.org/main/apple-touch-icon.png",
+"src": "assets/logos/ulster.png"
+},
+"upopoy": {
+"from": "https://ainu-upopoy.go.jp/wp/wp-content/uploads/2026/03/logo-upopoy.svg",
+"src": "assets/logos/upopoy.svg"
+}
+}
