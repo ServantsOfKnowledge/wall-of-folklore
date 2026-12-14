@@ -21,7 +21,7 @@ WALLS = {
               'kinds': [('campus', r'campus|college|universit|student'), ('indigenous', r'aboriginal|indigen|first nations|native|tribal'),
                         ('rural', r'kisan|krishi|rural|village|farm'), ('listener', r'free radio|freies|libre'), ('community', r'.')]},
     # shortcut: only museums named for folk culture or language (OSM has few archives tagged); add amenity=archive if mappers start using it.
-    'folklore': {'filter': 'nwr["tourism"="museum"]["name"~"folk|folclor|volkskund|heimat|oral history|language|dialect|janapada|lok kala|ethnograph",i]', 'min': 20, 'other': 'museum',
+    'folklore': {'filter': 'nwr["tourism"="museum"]["name"~"folk|folclor|volkskund|oral history|language|dialect|janapada|lok kala|ethnograph",i]', 'min': 20, 'other': 'museum',
                  'kinds': [('oral', r'oral history'), ('language', r'language|dialect'), ('music', r'music|song|instrument'), ('museum', r'.')]},
 }
 UA = {'User-Agent': 'servantsofknowledge-walls-data/1.0 (open data project)'}

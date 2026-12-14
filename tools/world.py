@@ -45,6 +45,8 @@ WALLS = {
         'drop': r'^$',
         'chain': False,
         'other': 'folklore',
+        # local-history and city museums sit under the folk museum classes too: a museum joins only if its name says folk life
+        'museum_name': r'folk|folclor|volkskund|ethnograph|ethnolog|open[- ]air|freilicht|skansen|minka|village museum|heritage village|janapada|lok ?kala|tribal|indigen|oral|language|dialect|sound|music|song|tradition|peasant|bauern|paysan',
     },
 }
 # Closed, or no longer a place you can visit, though Wikidata does not say so yet. Add a Q-id here to drop it.
@@ -106,8 +108,10 @@ def main(wall, out):
             name = b.get('aLabel', {}).get('value', key)
             if not point or key in seen or key in CLOSED or re.fullmatch(r'Q\d+', name) or not keep(name, int(b.get('parents', {}).get('value', 0)), cfg):
                 continue
-            seen[key] = [name, round(float(point[2]), 4), round(float(point[1]), 4), b.get('countryLabel', {}).get('value', ''), key,
-                         kind_of(name + ' ' + label, cfg['kinds'], cfg.get('other', wall if wall == 'radio' else 'bookshop'))]
+            kind = kind_of(name + ' ' + label, cfg['kinds'], cfg.get('other', wall if wall == 'radio' else 'bookshop'))
+            if kind == 'museum' and cfg.get('museum_name') and not re.search(cfg['museum_name'], name, re.I):
+                continue
+            seen[key] = [name, round(float(point[2]), 4), round(float(point[1]), 4), b.get('countryLabel', {}).get('value', ''), key, kind]
         time.sleep(0.3)
     for phrase in cfg.get('search', []):  # items whose class is not under a root, found by name
         try:
@@ -140,6 +144,7 @@ if __name__ == '__main__':
         f = WALLS['folklore']
         assert [kind_of(n, f['kinds'], 'folklore') for n in ['Oral History Centre', 'Endangered Languages Archive', 'Phonogrammarchiv', 'Norsk Folkemuseum', 'Karnataka Janapada Academy']] == ['oral', 'language', 'music', 'museum', 'folklore']
         assert re.search(f['name'], 'Irish Folklore Commission', re.I) and not re.search(f['name'], 'Institute of Physics', re.I)
+        assert re.search(f['museum_name'], 'Norsk Folkemuseum', re.I) and not re.search(f['museum_name'], 'Stadtmuseum Leonding', re.I)
         print('ok')
     else:
         main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else f'data/world-{sys.argv[1]}.json')
