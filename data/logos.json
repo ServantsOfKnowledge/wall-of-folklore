@@ -44,7 +44,7 @@
 "src": "assets/logos/ignca.ico"
 },
 "ilam": {
-"from": "https://www.ru.ac.za/favicon.ico",
+"from": "https://icons.duckduckgo.com/ip3/www.ru.ac.za.ico",
 "src": "assets/logos/ilam.ico"
 },
 "imp": {
@@ -66,6 +66,10 @@
 "living-tongues": {
 "from": "https://icons.duckduckgo.com/ip3/livingtongues.org.ico",
 "src": "assets/logos/living-tongues.png"
+},
+"minpaku": {
+"from": "https://icons.duckduckgo.com/ip3/www.minpaku.ac.jp.ico",
+"src": "assets/logos/minpaku.ico"
 },
 "munfla": {
 "from": "https://www.mun.ca/appinclude/stratum/favicon/apple-touch-icon-180x180.png",
