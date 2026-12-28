@@ -52,7 +52,7 @@
 "src": "assets/logos/imp.png"
 },
 "isof": {
-"from": "https://www.isof.se/images/18.44b3b69f179568601f18d7b2/1623070502588/favicon.ico",
+"from": "https://icons.duckduckgo.com/ip3/www.isof.se.ico",
 "src": "assets/logos/isof.ico"
 },
 "kahaka": {
@@ -92,7 +92,7 @@
 "src": "assets/logos/norsk-folkemuseum.webp"
 },
 "paradisec": {
-"from": "https://icons.duckduckgo.com/ip3/www.paradisec.org.au.ico",
+"from": "https://www.paradisec.org.au/favicon.ico",
 "src": "assets/logos/paradisec.ico"
 },
 "pari": {
@@ -122,6 +122,10 @@
 "smithsonian-folklife": {
 "from": "https://icons.duckduckgo.com/ip3/folklife.si.edu.ico",
 "src": "assets/logos/smithsonian-folklife.png"
+},
+"sna": {
+"from": "https://www.sangeetnatak.gov.in/public/favicon.jpeg",
+"src": "assets/logos/sna.jpg"
 },
 "sss": {
 "from": "https://icons.duckduckgo.com/ip3/www.ed.ac.uk.ico",
